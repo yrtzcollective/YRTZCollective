@@ -142,5 +142,5 @@ body {
 .wordmark-wrap { position: relative; display: inline-block; }
 .wordmark-wrap .wordmark { position: relative; z-index: 1; }
 .star { position: absolute; z-index: 0; height: auto; pointer-events: none; }
-.star-l { width: 28%; left: -14%; top: 41%; }
-.star-r { width: 28%; left: 88%; top: -27%; }
+.star-l { width: 28%; left: -10%; top: 40%; }
+.star-r { width: 28%; left: 86%; top: -24%; }
