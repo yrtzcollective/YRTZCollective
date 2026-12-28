@@ -32,6 +32,7 @@
       <input id="email" name="email" type="email" required placeholder="Email address" autocomplete="email">
       <button type="submit">Notify me</button>
       <p class="signup-note" id="signup-note" aria-live="polite"></p>
+      <p class="account-line">Want an early account? <button type="button" class="link-btn" id="early-account">Request an early account</button></p>
     </form>
   </main>
 
@@ -43,6 +44,20 @@
   <script>
     // Opens the visitor's email app with a pre-filled message to the brand.
     // No data is stored on the site; the email is sent from the visitor's own account.
+    document.getElementById("early-account").addEventListener("click", function () {
+      var input = document.getElementById("email");
+      var note = document.getElementById("signup-note");
+      if (!input.value || !input.checkValidity()) {
+        note.textContent = "Enter your email above, then request an early account.";
+        input.focus();
+        return;
+      }
+      var subject = encodeURIComponent("Early account request");
+      var body = encodeURIComponent("Please set up an early account for: " + input.value);
+      window.location.href = "mailto:yrtzcollective@gmail.com?subject=" + subject + "&body=" + body;
+      note.textContent = "Your request is ready to send from your email app. Accounts are not live yet.";
+    });
+
     document.getElementById("signup").addEventListener("submit", function (e) {
       e.preventDefault();
       var input = document.getElementById("email");
