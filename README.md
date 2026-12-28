@@ -21,7 +21,7 @@ The six SVG figures in `assets/models/` are placeholders. Delete them once you a
 Give a model a `frames` array instead of `src`, and the script flips through the frames while the model moves:
 
 ```js
-{ name: "Look 07", detail: "...", price: "£900",
+{ name: "Look 07", detail: "...", price: "$900",
   frames: ["assets/walk/07-01.png", "assets/walk/07-02.png", "assets/walk/07-03.png", "assets/walk/07-04.png"] }
 ```
 
