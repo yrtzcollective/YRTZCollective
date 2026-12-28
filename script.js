@@ -34,8 +34,8 @@ const info   = document.getElementById("info");
 const pName  = document.getElementById("pName");
 const pDetail= document.getElementById("pDetail");
 const pPrice = document.getElementById("pPrice");
-const addBtn = document.getElementById("add");
-const bagBtn = document.getElementById("bag");
+// const addBtn = document.getElementById("add");
+// const bagBtn = document.getElementById("bag");
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -146,10 +146,12 @@ function showInfo(m) {
   }, 180);
 }
 
+/* Bag and Add-to-bag are hidden; re-enable together with the markup.
 addBtn.addEventListener("click", () => {
   bagCount += 1;
   bagBtn.textContent = `Bag (${bagCount})`;
 });
+*/
 
 /* ---------- Controls ---------- */
 stage.addEventListener("mouseenter", () => (hovering = true));
