@@ -1,7 +1,16 @@
+/* ---------- Fonts (self-hosted, OFL via Fontsource) ---------- */
+@font-face { font-family: "Glacial Indifference"; src: url("assets/fonts/glacial-indifference-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Glacial Indifference"; src: url("assets/fonts/glacial-indifference-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Boldonse"; src: url("assets/fonts/boldonse-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+/* Closest stand-in for MalibuRing (not available); swap to MalibuRing when its file is added. */
+@font-face { font-family: "Script Accent"; src: url("assets/fonts/pinyon-script-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
 :root {
-  --bg: #ffffff;
-  --ink: #111111;
-  --muted: #7a7a7a;
+  --bg: #FFFFFF;
+  --ink: #000000;
+  --muted: #83878B;
+  --pink: #FF19A3;
+  --slate: #C8D1D9;
   --header-h: 64px;
   --nav-h: 56px;
 }
@@ -13,7 +22,7 @@ html, body { height: 100%; }
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: "Hanken Grotesk", system-ui, sans-serif;
+  font-family: "Glacial Indifference", "Hanken Grotesk", system-ui, sans-serif;
   overflow: hidden;
 }
 
@@ -29,11 +38,12 @@ body {
 }
 
 .mark {
-  font-family: "Instrument Serif", serif;
-  font-size: 2rem;
+  font-family: "Boldonse", system-ui, sans-serif;
+  font-size: 1rem;
   color: var(--ink);
   text-decoration: none;
   letter-spacing: -0.01em;
+  text-transform: uppercase;
 }
 
 .bag {
@@ -44,6 +54,11 @@ body {
   cursor: pointer;
   color: var(--ink);
 }
+
+/* Brand type: Boldonse for headings, Glacial Indifference for body,
+   MalibuRing (script) for accents. Glacial Indifference and MalibuRing
+   are not on Google Fonts; load them with @font-face once the files are added. */
+.script { font-family: "Script Accent", "MalibuRing", cursive; font-weight: 400; }
 
 /* ---------- Runway ---------- */
 .stage {
@@ -108,23 +123,26 @@ body {
   line-height: 1.5;
 }
 
-.info .name   { text-transform: uppercase; letter-spacing: .04em; font-weight: 500; }
+.info .name   { text-transform: uppercase; letter-spacing: .04em; font-family: "Boldonse", system-ui, sans-serif; font-size: .75rem; }
 .info .detail { color: var(--muted); margin-top: 6px; }
-.info .price  { font-family: "Instrument Serif", serif; font-size: 1.6rem; margin: 14px 0 12px; }
+.info .price  { font-family: "Boldonse", system-ui, sans-serif; font-size: 1rem; margin: 14px 0 12px; }
 
 .info p { transition: opacity .25s ease; }
 .info.swap p { opacity: 0; }
 
 .add {
-  background: var(--ink);
-  color: #fff;
+  background: var(--pink);
+  color: var(--ink);
   border: 0;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-weight: 500;
   padding: 10px 18px;
   font: inherit;
   font-size: 0.7rem;
   cursor: pointer;
 }
-.add:hover { opacity: .85; }
+.add:hover { background: var(--ink); color: var(--pink); }
 
 /* ---------- Bottom nav ---------- */
 .bottom {
@@ -142,9 +160,9 @@ body {
   z-index: 1000;
 }
 .bottom a { color: var(--ink); text-decoration: none; }
-.bottom a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.bottom a:hover { color: var(--pink); text-decoration: underline; text-decoration-color: var(--pink); text-underline-offset: 4px; }
 
-button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 700px) {
