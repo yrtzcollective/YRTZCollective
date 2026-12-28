@@ -8,12 +8,12 @@
    ============================================================ */
 
 const MODELS = [
-  { name: "Balloon sleeve leather top", detail: "Nappa leather with asymmetric zip closure.", price: "£1,890", src: "assets/models/model-1.svg" },
-  { name: "Column wool dress",          detail: "Floor-length knit with a high neck.",          price: "£2,150", src: "assets/models/model-2.svg" },
-  { name: "Tailored trousers",          detail: "Straight leg, pressed crease, wool crepe.",    price: "£640",   src: "assets/models/model-3.svg" },
-  { name: "Satin slip skirt",           detail: "Bias cut, midi length.",                       price: "£520",   src: "assets/models/model-4.svg" },
-  { name: "Cropped bomber",             detail: "Boxy fit in washed cotton twill.",             price: "£780",   src: "assets/models/model-5.svg" },
-  { name: "Pleated midi dress",         detail: "Fine pleats, relaxed sleeve.",                 price: "£1,260", src: "assets/models/model-6.svg" },
+  { name: "Balloon sleeve leather top", detail: "Nappa leather with asymmetric zip closure.", price: "$2,545", src: "assets/models/model-1.svg" },
+  { name: "Column wool dress",          detail: "Floor-length knit with a high neck.",          price: "$1,150", src: "assets/models/model-2.svg" },
+  { name: "Tailored trousers",          detail: "Straight leg, pressed crease, wool crepe.",    price: "$350",   src: "assets/models/model-3.svg" },
+  { name: "Satin slip skirt",           detail: "Bias cut, midi length.",                       price: "$425",   src: "assets/models/model-4.svg" },
+  { name: "Cropped bomber",             detail: "Boxy fit in washed cotton twill.",             price: "$837",   src: "assets/models/model-5.svg" },
+  { name: "Pleated midi dress",         detail: "Fine pleats, relaxed sleeve.",                 price: "$949", src: "assets/models/model-6.svg" },
 
   /* Walk-cycle example (swap in your own frames):
   { name: "Look 07", detail: "...", price: "£900",
