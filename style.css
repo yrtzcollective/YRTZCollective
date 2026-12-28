@@ -100,3 +100,40 @@ body {
 }
 .foot a:hover { color: var(--pink); }
 .foot a:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.signup {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+  width: min(420px, 100%);
+  margin-top: 28px;
+}
+.signup input {
+  flex: 1 1 220px;
+  border: 1px solid var(--ink);
+  border-right: 0;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--bg);
+  border-radius: 0;
+}
+.signup input:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+.signup button {
+  background: var(--pink);
+  color: var(--ink);
+  border: 1px solid var(--pink);
+  padding: 12px 18px;
+  font: inherit;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  cursor: pointer;
+  border-radius: 0;
+}
+.signup button:hover { background: var(--ink); color: var(--pink); border-color: var(--ink); }
+.signup button:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+.signup-note { width: 100%; font-size: 13px; color: var(--muted); margin-top: 10px; min-height: 1em; }

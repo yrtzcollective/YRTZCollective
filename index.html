@@ -23,11 +23,35 @@
     <h2 class="heading">The runway is almost ready</h2>
     <p class="lede">We are building the new collection site. Follow along and we will let you know when the doors open.</p>
     <p class="script">see you on the runway</p>
+    <form class="signup" id="signup" action="mailto:yrtzcollective@gmail.com" method="post" enctype="text/plain">
+      <label class="sr-only" for="email">Email address</label>
+      <input id="email" name="email" type="email" required placeholder="Email address" autocomplete="email">
+      <button type="submit">Notify me</button>
+      <p class="signup-note" id="signup-note" aria-live="polite"></p>
+    </form>
   </main>
 
   <footer class="foot">
     <a href="https://www.instagram.com/yrtzcollective/">Instagram</a>
     <a href="mailto:yrtzcollective@gmail.com">Contact</a>
   </footer>
+
+  <script>
+    // Opens the visitor's email app with a pre-filled message to the brand.
+    // No data is stored on the site; the email is sent from the visitor's own account.
+    document.getElementById("signup").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var input = document.getElementById("email");
+      var note = document.getElementById("signup-note");
+      if (!input.value || !input.checkValidity()) {
+        note.textContent = "Enter a valid email address.";
+        return;
+      }
+      var subject = encodeURIComponent("Notify me when YRTZ Collective launches");
+      var body = encodeURIComponent("Please add this address to the launch list: " + input.value);
+      window.location.href = "mailto:yrtzcollective@gmail.com?subject=" + subject + "&body=" + body;
+      note.textContent = "Thanks. If your email app did not open, write to yrtzcollective@gmail.com.";
+    });
+  </script>
 </body>
 </html>
