@@ -137,3 +137,10 @@ body {
 .signup button:hover { background: var(--ink); color: var(--pink); border-color: var(--ink); }
 .signup button:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
 .signup-note { width: 100%; font-size: 13px; color: var(--muted); margin-top: 10px; min-height: 1em; }
+
+/* Slate stars from the logo, behind the wordmark */
+.wordmark-wrap { position: relative; display: inline-block; }
+.wordmark-wrap .wordmark { position: relative; z-index: 1; }
+.star { position: absolute; z-index: 0; height: auto; pointer-events: none; }
+.star-l { width: 34%; left: -22%; bottom: -55%; }
+.star-r { width: 26%; right: -16%; top: -48%; }
