@@ -139,8 +139,8 @@ body {
 .signup-note { width: 100%; font-size: 13px; color: var(--muted); margin-top: 10px; min-height: 1em; }
 
 /* Slate stars from the logo, behind the wordmark */
-.wordmark-wrap { position: relative; display: inline-block; }
+.wordmark-wrap { position: relative; display: inline-block; isolation: isolate; }
 .wordmark-wrap .wordmark { position: relative; z-index: 1; }
-.star { position: absolute; z-index: 0; height: auto; pointer-events: none; }
+.star { position: absolute; z-index: -1; height: auto; pointer-events: none; }
 .star-l { width: 28%; left: -10%; top: 40%; }
 .star-r { width: 28%; left: 86%; top: -24%; }
